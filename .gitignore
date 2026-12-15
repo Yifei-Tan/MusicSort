@@ -1,0 +1,16 @@
+# Local playlists, historical account-specific sync experiment and machine state
+/local/
+/sync-zhang.cjs
+/同步张学友.cmd
+/bridge/native.json
+/bridge/runtime.json
+/bridge/launch.cmd
+.env*
+*.sqlite*
+*.db
+*.log
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

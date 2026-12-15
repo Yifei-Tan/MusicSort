@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "听序 · 网易云歌单整理",
+  "version": "2.1.0",
+  "description": "描述想听的歌，选择网易云歌单，由 Codex 选曲排序，听序创建私密歌单。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://music.163.com/*"
+      ],
+      "js": [
+        "sort.js"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

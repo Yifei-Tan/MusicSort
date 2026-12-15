@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "reason",
+    "order"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "order": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    }
+  }
+}
